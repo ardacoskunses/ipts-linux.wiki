@@ -1,1 +1,5 @@
-Welcome to the ipts-linux wiki!
+### Welcome to the ipts-linux wiki!
+
+Intel Precise Touch and Stylus Technology offloads the touch signal processing to GPU and enable more computational power to support advanced algorithms. 
+
+Intel developed the HID Driver for Linux kernel for Intel Precise Touch. The development is still in progress and has not yet been up streamed. This HID Driver was developed for Linux Kernel 4.4 and above.
